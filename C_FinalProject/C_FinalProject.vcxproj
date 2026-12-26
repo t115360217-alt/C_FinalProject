@@ -18,14 +18,6 @@
       <Platform>x64</Platform>
     </ProjectConfiguration>
   </ItemGroup>
-  <ItemGroup>
-    <ClCompile Include="player_bag.c" />
-    <ClCompile Include="save_load.c" />
-  </ItemGroup>
-  <ItemGroup>
-    <ClInclude Include="player_bag.h" />
-    <ClInclude Include="save_load.h" />
-  </ItemGroup>
   <PropertyGroup Label="Globals">
     <VCProjectVersion>17.0</VCProjectVersion>
     <Keyword>Win32Proj</Keyword>
@@ -130,6 +122,14 @@
       <GenerateDebugInformation>true</GenerateDebugInformation>
     </Link>
   </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClInclude Include="battle.h" />
+    <ClInclude Include="game_types.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="battle.c" />
+    <ClCompile Include="main.c" />
+  </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
   </ImportGroup>
